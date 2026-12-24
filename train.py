@@ -63,5 +63,4 @@ model.compile(
     ],
     metrics=["accuracy"],
 )
-
 model.fit(ds_train, epochs=10,verbose=2)
